@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "611149222516",
+    "firebase_url": "https://mvvm-project-part--02-default-rtdb.firebaseio.com",
+    "project_id": "mvvm-project-part--02",
+    "storage_bucket": "mvvm-project-part--02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611149222516:android:72dc01c1fbee7dfd55f721",
+        "android_client_info": {
+          "package_name": "com.example.mvvmprojectpart_02"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa1qo5wWf9Ht2P8RMbOoz0_4lqAVMXoV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
